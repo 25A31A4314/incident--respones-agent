@@ -46,7 +46,7 @@ from memory import (
     reflect_on_incidents,
     retain_incident,
 )
-from src.config import AppConfig, get_configuration_diagnostics
+from config import AppConfig, get_configuration_diagnostics
 
 
 def _render_memory_insights(
