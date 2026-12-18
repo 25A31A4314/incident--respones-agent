@@ -6,7 +6,7 @@ from ai_engine import get_groq_status
 from database import check_database_connection
 from memory import get_hindsight_status
 from config import load_config
-from src.ui_views import (
+from ui_views import (
     render_analytics_page,
     render_analyze_page,
     render_incident_management_page,
