@@ -5,7 +5,7 @@ import streamlit as st
 from ai_engine import get_groq_status
 from database import check_database_connection
 from memory import get_hindsight_status
-from src.config import load_config
+from config import load_config
 from src.ui_views import (
     render_analytics_page,
     render_analyze_page,
