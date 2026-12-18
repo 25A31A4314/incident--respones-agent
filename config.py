@@ -13,7 +13,7 @@ from typing import Optional
 from dotenv import load_dotenv
 
 # Resolve the project root directory (parent of src/)
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent
 ENV_PATH = PROJECT_ROOT / ".env"
 
 _GROQ_PLACEHOLDER = "your_groq_api_key_here"
