@@ -1,0 +1,11 @@
+# Web dashboard framework
+streamlit
+
+# Loads API keys and settings from a local .env file
+python-dotenv
+
+# Groq LLM client (to be integrated in the next phase)
+groq
+
+# Hindsight memory client (to be integrated in the next phase)
+hindsight-client
