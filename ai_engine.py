@@ -18,7 +18,7 @@ import groq
 from groq import Groq
 
 from memory import RecallOutcome, ReflectionOutcome, extract_successful_resolutions
-from config import appConfig,load_config
+from config import AppConfig,load_config
 
 logger = logging.getLogger(__name__)
 
