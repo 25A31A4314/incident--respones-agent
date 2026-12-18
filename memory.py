@@ -18,7 +18,7 @@ import aiohttp
 from hindsight_client import Hindsight
 from hindsight_client_api.exceptions import ApiException, OpenApiException
 
-from config import appConfig,load_config
+from config import AppConfig, load_config
 
 logger = logging.getLogger(__name__)
 
